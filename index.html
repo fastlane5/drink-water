@@ -61,6 +61,9 @@
   /* 카드 헤더 (제목 + 9점 드래그 핸들) */
   .card-head { position: relative; text-align: center; margin-bottom: 16px; }
   .card-head h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
+  .card-head h1 a { color: inherit; text-decoration: none; transition: color 0.15s ease; }
+  .card-head h1 a:hover { color: var(--accent-deep); text-decoration: underline; text-underline-offset: 4px; }
+  .card-head h1 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
   .card-head .date { font-size: 0.8rem; color: var(--ink-soft); margin-top: 4px; }
   .card-head-sm {
     display: flex;
@@ -393,7 +396,7 @@
   <!-- ── 메인 카드 ── -->
   <main class="card main-card" data-id="main">
     <div class="card-head">
-      <h1>목 말라요 💧</h1>
+      <h1><a href="https://litt.ly/meetatthetop" target="_blank" rel="noopener">목 말라요 💧</a></h1>
       <button class="handle" type="button" aria-label="카드 위치 이동 (드래그)"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></button>
       <p class="date" id="todayLabel"></p>
     </div>
